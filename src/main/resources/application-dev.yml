@@ -1,0 +1,17 @@
+spring:
+    redis:
+        host: 192.168.23.21
+        port: 6379
+    datasource:
+        druid:
+            driver-class-name: org.postgresql.Driver
+            url: jdbc:postgresql://192.168.23.112:5432/postgres?useSSL=false
+            username: postgres
+            password: 123456
+netty:
+    port: 8889
+sync:
+    config:
+        file-root-dir: D:\\Code\\Java\\sync_server\\logs
+    notification:
+        service-urls: http://code_service:6000,http://robot_tb:5533,http://robot_tw:5888,http://robot_tw:5900,http://robot_tw:5913
